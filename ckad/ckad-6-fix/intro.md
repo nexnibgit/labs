@@ -10,6 +10,8 @@ Something is broken in the building. Find it and fix it, the way the exam expect
 - Click **Check** when you think you are done. Run `ckad-check <task>` to see every check in the terminal.
 - Messed up a task? `ckad-reset <task>` rebuilds it and restarts the timer.
 
-This lab goes with the NexNibTech CKAD course on YouTube. Everything here can be solved in this browser terminal.
+📺 **Watch the lessons:** the NexNibTech CKAD course on YouTube: [https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q](https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q). Subscribe for new labs and videos.
+
+Everything here can be solved in this browser terminal.
 
 <small>These are original practice tasks written by NexNibTech. They are not real exam questions. CKAD is a trademark of the Linux Foundation; this lab is not affiliated with it.</small>

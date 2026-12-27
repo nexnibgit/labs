@@ -1,6 +1,6 @@
 {
   "title": "NexNibTech CKAD Labs",
-  "description": "32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser.",
+  "description": "32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser. Video lessons: NexNibTech on YouTube, https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q",
   "items": [
     {
       "path": "ckad-1-build"

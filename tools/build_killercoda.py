@@ -20,6 +20,9 @@ STAGES = [
 ]
 MOCK = ("ckad-7-mock", "CKAD Lab 7: 60-minute mock exam (12 tasks)", "kubernetes-kubeadm-2nodes")
 
+YOUTUBE = "https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q"
+YT_LINE = f"📺 **Watch the lessons:** the NexNibTech CKAD course on YouTube: [{YOUTUBE}]({YOUTUBE}). Subscribe for new labs and videos."
+
 DISCLAIMER = ("These are original practice tasks written by NexNibTech. They are not real exam questions. "
               "CKAD is a trademark of the Linux Foundation; this lab is not affiliated with it.")
 
@@ -227,7 +230,9 @@ def intro_md(title, n, stage_blurb):
 - Click **Check** when you think you are done. Run `ckad-check <task>` to see every check in the terminal.
 - Messed up a task? `ckad-reset <task>` rebuilds it and restarts the timer.
 
-This lab goes with the NexNibTech CKAD course on YouTube. Everything here can be solved in this browser terminal.
+{YT_LINE}
+
+Everything here can be solved in this browser terminal.
 
 <small>{DISCLAIMER}</small>
 """
@@ -238,6 +243,8 @@ def finish_md(title):
 Nice work. If a task took longer than its goal time, do it again tomorrow: speed comes from repetition.
 
 Next: pick the next lab in the NexNibTech CKAD series.
+
+{YT_LINE}
 
 <small>{DISCLAIMER}</small>
 """
@@ -317,6 +324,8 @@ score=$(bash /opt/ckad-lab/mock/grade.sh 2>/dev/null | sed 's/\x1b\[[0-9;]*m//g'
 Twelve tasks from all six labs, in one cluster, against the clock: 60 minutes, pass mark 66%.
 Treat it like exam day: no hints, use only the terminal and kubernetes.io/docs.
 
+{YT_LINE}
+
 <small>{DISCLAIMER}</small>
 """)
     w(os.path.join(dst, "prepare.sh"), prepare_sh("mock"), True)
@@ -339,7 +348,7 @@ def main():
     build_mock()
     w(os.path.join(ROOT, "structure.json"), json.dumps({
         "title": "NexNibTech CKAD Labs",
-        "description": "32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser.",
+        "description": f"32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser. Video lessons: NexNibTech on YouTube, {YOUTUBE}",
         "items": [{"path": s} for s, _ in made] + [{"path": MOCK[0]}]}, indent=2) + "\n")
     w(os.path.join(REPO, "structure.json"), json.dumps({"items": [{"path": "ckad"}]}, indent=2) + "\n")
     print("built", sum(n for _, n in made), "tasks in", len(made), "labs + mock")

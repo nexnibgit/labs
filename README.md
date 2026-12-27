@@ -2,6 +2,9 @@
 
 Free, hands-on labs that run in your browser on [Killercoda](https://killercoda.com). No install, no cloud bill.
 
+- **Open the CKAD labs:** https://killercoda.com/nexnibgit/course/ckad
+- **Watch the lessons:** [NexNibTech on YouTube](https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q)
+
 ## CKAD Labs
 
 32 practice tasks in 6 labs plus a 60-minute mock exam. Every task gives you a real Kubernetes

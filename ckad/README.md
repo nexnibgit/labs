@@ -1,6 +1,6 @@
 # CKAD labs for Killercoda
 
-32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser.
+32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser. Video lessons: NexNibTech on YouTube, https://www.youtube.com/channel/UCGqFXjQ9bf_S6dy820-is3Q
 
 Each folder below is one Killercoda scenario (a lab). Killercoda reads `structure.json` to show them
 in this order as one course. Learners open them on Killercoda with a free account; nothing here needs
