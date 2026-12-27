@@ -1,0 +1,7 @@
+# The "form" you fill in when you install this chart.
+replicaCount: 1
+image:
+  repository: nginx
+  tag: 1.26-alpine
+service:
+  port: 80

@@ -1,0 +1,15 @@
+# CKAD Lab 2: Release (rollouts, canary, blue-green, Jobs, Helm, Kustomize)
+
+Renovating without kicking tenants out: rollouts, rollbacks, canary and blue-green, Jobs, CronJobs, Helm and Kustomize.
+
+**How it works**
+
+- You get a real Kubernetes cluster in the terminal on the right, for one hour (free account).
+- There are 7 tasks. Each one sets up its own starting state, so you can do them in any order you like by clicking through.
+- Each task has a goal time, the apartment-building picture that explains the idea, hints, and the full solution.
+- Click **Check** when you think you are done. Run `ckad-check <task>` to see every check in the terminal.
+- Messed up a task? `ckad-reset <task>` rebuilds it and restarts the timer.
+
+This lab goes with the NexNibTech CKAD course on YouTube. Everything here can be solved in this browser terminal.
+
+<small>These are original practice tasks written by NexNibTech. They are not real exam questions. CKAD is a trademark of the Linux Foundation; this lab is not affiliated with it.</small>

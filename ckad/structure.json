@@ -1,0 +1,27 @@
+{
+  "title": "NexNibTech CKAD Labs",
+  "description": "32 hands-on CKAD practice tasks in 6 labs plus a 60-minute mock, with automatic checks. Free, in your browser.",
+  "items": [
+    {
+      "path": "ckad-1-build"
+    },
+    {
+      "path": "ckad-2-release"
+    },
+    {
+      "path": "ckad-3-secure"
+    },
+    {
+      "path": "ckad-4-network"
+    },
+    {
+      "path": "ckad-5-observe"
+    },
+    {
+      "path": "ckad-6-fix"
+    },
+    {
+      "path": "ckad-7-mock"
+    }
+  ]
+}

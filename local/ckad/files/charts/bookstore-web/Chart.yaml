@@ -1,0 +1,6 @@
+apiVersion: v2
+name: bookstore-web
+description: NexNib Books web front (nginx) for the CKAD confidence lab
+type: application
+version: 0.1.0
+appVersion: "1.26"

@@ -1,0 +1,75 @@
+{
+  "title": "CKAD Lab 2: Release (rollouts, canary, blue-green, Jobs, Helm, Kustomize)",
+  "description": "7 hands-on CKAD practice tasks with automatic checks. Renovating without kicking tenants out: rollouts, rollbacks, canary and blue-green, Jobs, CronJobs, Helm and Kustomize.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "prepare.sh"
+    },
+    "steps": [
+      {
+        "title": "Task 2.1: Roll back a broken update",
+        "text": "step-2-1/text.md",
+        "background": "step-2-1/background.sh",
+        "foreground": "step-2-1/foreground.sh",
+        "verify": "step-2-1/verify.sh"
+      },
+      {
+        "title": "Task 2.2: Canary: send 1 in 4 requests to v2",
+        "text": "step-2-2/text.md",
+        "background": "step-2-2/background.sh",
+        "foreground": "step-2-2/foreground.sh",
+        "verify": "step-2-2/verify.sh"
+      },
+      {
+        "title": "Task 2.3: Blue-green: switch all traffic to green",
+        "text": "step-2-3/text.md",
+        "background": "step-2-3/background.sh",
+        "foreground": "step-2-3/foreground.sh",
+        "verify": "step-2-3/verify.sh"
+      },
+      {
+        "title": "Task 2.4: One-off Job: count the books",
+        "text": "step-2-4/text.md",
+        "background": "step-2-4/background.sh",
+        "foreground": "step-2-4/foreground.sh",
+        "verify": "step-2-4/verify.sh"
+      },
+      {
+        "title": "Task 2.5: Nightly CronJob, then run it now",
+        "text": "step-2-5/text.md",
+        "background": "step-2-5/background.sh",
+        "foreground": "step-2-5/foreground.sh",
+        "verify": "step-2-5/verify.sh"
+      },
+      {
+        "title": "Task 2.6: Helm: install, then upgrade the shelf chart",
+        "text": "step-2-6/text.md",
+        "background": "step-2-6/background.sh",
+        "foreground": "step-2-6/foreground.sh",
+        "verify": "step-2-6/verify.sh"
+      },
+      {
+        "title": "Task 2.7: Kustomize: a prod overlay for the catalog",
+        "text": "step-2-7/text.md",
+        "background": "step-2-7/background.sh",
+        "foreground": "step-2-7/foreground.sh",
+        "verify": "step-2-7/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        {
+          "file": "ckad-lab.tgz",
+          "target": "/opt"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

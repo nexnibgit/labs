@@ -1,0 +1,15 @@
+# CKAD Lab 6: Break and fix (ImagePullBackOff, CrashLoopBackOff, OOMKilled and more)
+
+Something is broken in the building. Find it and fix it, the way the exam expects.
+
+**How it works**
+
+- You get a real Kubernetes cluster in the terminal on the right, for one hour (free account).
+- There are 6 tasks. Each one sets up its own starting state, so you can do them in any order you like by clicking through.
+- Each task has a goal time, the apartment-building picture that explains the idea, hints, and the full solution.
+- Click **Check** when you think you are done. Run `ckad-check <task>` to see every check in the terminal.
+- Messed up a task? `ckad-reset <task>` rebuilds it and restarts the timer.
+
+This lab goes with the NexNibTech CKAD course on YouTube. Everything here can be solved in this browser terminal.
+
+<small>These are original practice tasks written by NexNibTech. They are not real exam questions. CKAD is a trademark of the Linux Foundation; this lab is not affiliated with it.</small>

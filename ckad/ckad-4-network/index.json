@@ -1,0 +1,61 @@
+{
+  "title": "CKAD Lab 4: Network (Services, Ingress, NetworkPolicy)",
+  "description": "5 hands-on CKAD practice tasks with automatic checks. Doors, hallways and the front gate: Services, Ingress and NetworkPolicies.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "prepare.sh"
+    },
+    "steps": [
+      {
+        "title": "Task 4.1: ClusterIP Service for the API",
+        "text": "step-4-1/text.md",
+        "background": "step-4-1/background.sh",
+        "foreground": "step-4-1/foreground.sh",
+        "verify": "step-4-1/verify.sh"
+      },
+      {
+        "title": "Task 4.2: NodePort Service for the web front",
+        "text": "step-4-2/text.md",
+        "background": "step-4-2/background.sh",
+        "foreground": "step-4-2/foreground.sh",
+        "verify": "step-4-2/verify.sh"
+      },
+      {
+        "title": "Task 4.3: Ingress: one gate, two paths",
+        "text": "step-4-3/text.md",
+        "background": "step-4-3/background.sh",
+        "foreground": "step-4-3/foreground.sh",
+        "verify": "step-4-3/verify.sh"
+      },
+      {
+        "title": "Task 4.4: NetworkPolicy: only the API may reach the database",
+        "text": "step-4-4/text.md",
+        "background": "step-4-4/background.sh",
+        "foreground": "step-4-4/foreground.sh",
+        "verify": "step-4-4/verify.sh"
+      },
+      {
+        "title": "Task 4.5: Default deny, then allow DNS",
+        "text": "step-4-5/text.md",
+        "background": "step-4-5/background.sh",
+        "foreground": "step-4-5/foreground.sh",
+        "verify": "step-4-5/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        {
+          "file": "ckad-lab.tgz",
+          "target": "/opt"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

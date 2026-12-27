@@ -1,0 +1,61 @@
+{
+  "title": "CKAD Lab 3: Secure (ConfigMaps, Secrets, RBAC, securityContext, quotas)",
+  "description": "5 hands-on CKAD practice tasks with automatic checks. Keys, house rules and budgets: ConfigMaps, Secrets, ServiceAccounts with RBAC, securityContext, requests, limits and quotas.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "prepare.sh"
+    },
+    "steps": [
+      {
+        "title": "Task 3.1: ConfigMap and Secret into the API Pod",
+        "text": "step-3-1/text.md",
+        "background": "step-3-1/background.sh",
+        "foreground": "step-3-1/foreground.sh",
+        "verify": "step-3-1/verify.sh"
+      },
+      {
+        "title": "Task 3.2: ServiceAccount and RBAC for the inventory app",
+        "text": "step-3-2/text.md",
+        "background": "step-3-2/background.sh",
+        "foreground": "step-3-2/foreground.sh",
+        "verify": "step-3-2/verify.sh"
+      },
+      {
+        "title": "Task 3.3: A locked-down nginx Pod",
+        "text": "step-3-3/text.md",
+        "background": "step-3-3/background.sh",
+        "foreground": "step-3-3/foreground.sh",
+        "verify": "step-3-3/verify.sh"
+      },
+      {
+        "title": "Task 3.4: Requests and limits for the cache",
+        "text": "step-3-4/text.md",
+        "background": "step-3-4/background.sh",
+        "foreground": "step-3-4/foreground.sh",
+        "verify": "step-3-4/verify.sh"
+      },
+      {
+        "title": "Task 3.5: Quota and default limits for a team",
+        "text": "step-3-5/text.md",
+        "background": "step-3-5/background.sh",
+        "foreground": "step-3-5/foreground.sh",
+        "verify": "step-3-5/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        {
+          "file": "ckad-lab.tgz",
+          "target": "/opt"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
