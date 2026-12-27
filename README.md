@@ -25,11 +25,19 @@ In the terminal: `ckad-check <task>` shows every check, `ckad-reset <task>` rebu
 These are original practice tasks, not real exam questions. CKAD is a trademark of the Linux
 Foundation; these labs are not affiliated with it.
 
+## What's in this repo
+
+| Folder | What it is |
+|---|---|
+| [`ckad/`](ckad/) | The CKAD labs for Killercoda (browser) |
+| [`local/`](local/) | The same labs for your own computer |
+| [`tools/`](tools/) | Source and build scripts, for maintainers |
+
+Every folder has its own README.
+
 ## For maintainers
 
 - `ckad/` holds the Killercoda scenarios (`index.json` + Markdown + Bash per lab). `structure.json` groups them.
-- The scenarios are generated. Edit the tasks in `tools/confidence-lab-src/` (`tasks_a.py`, `tasks_b.py`, `mock.py`),
-  run `python3 gen.py; python3 mock.py` there to rebuild the lab, then
-  `python3 tools/build_killercoda.py <lab folder> .` to rebuild `ckad/`.
+- The scenarios are generated from `local/ckad`. To change a task, follow the rebuild steps in [`tools/README.md`](tools/README.md).
 - Each lab's scripts ship as `assets/ckad-lab.tgz`, unpacked to `/opt/ckad-lab` when the scenario starts.
 - `tools/test_local.sh` is the test used before publishing (needs a test control plane; Pod-runtime checks skipped).
